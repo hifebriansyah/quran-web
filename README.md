@@ -12,7 +12,7 @@ npm run dev        # http://localhost:5173
 npm run storybook  # http://localhost:6007
 npm run build      # build/client: one HTML file per page + 404.html, sitemap.xml, robots.txt
 npm run typecheck && npm run lint
-npm run build:local  # for Apache: BASE_PATH=/for-fun/quran/, plus Storybook at /storybook/
+npm run build:local  # for Apache: BASE_PATH=/for-fun/quran-web/, plus Storybook at /storybook/
 ```
 
 ## Data (file based)
@@ -74,4 +74,4 @@ addresses and are cached for hours, so every build puts its id on them: `.../id/
 
 `.github/workflows/static.yml` builds and publishes `build/client` (Storybook at `/storybook/`) to GitHub Pages; set the custom
 domain `quran.situs.id` in the repository's Pages settings. `.htaccess` serves the build on local Apache at
-http://localhost/for-fun/quran/.
+http://localhost/for-fun/quran-web/.

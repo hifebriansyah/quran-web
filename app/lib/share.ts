@@ -2,7 +2,7 @@ import { useCallback } from "react";
 import { useToast } from "~/components/Toast";
 import { t, type Lang } from "./i18n";
 
-// the site may be served from a folder (BASE_URL "/for-fun/quran/"); Storybook uses a relative base, so no prefix there
+// the site may be served from a folder (BASE_URL "/for-fun/quran-web/"); Storybook uses a relative base, so no prefix there
 const folder = import.meta.env.BASE_URL.startsWith("/") ? import.meta.env.BASE_URL.replace(/\/$/, "") : "";
 export const linkTo = (path: string) => `${location.origin}${folder}${path}`;
 
