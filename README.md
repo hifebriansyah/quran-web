@@ -3,6 +3,8 @@
 The Quran with Arabic text, transliteration and a translation, in Indonesian (`/id/`) and English (`/en/`).
 Vite, React 19, React Router 7 (framework mode, `ssr: false`, pre-rendered), Tailwind CSS 4 and Storybook.
 
+Native apps of the same: `../quran-android` ([repo](https://github.com/hifebriansyah/quran-android)) and `../quran-ios` ([repo](https://github.com/hifebriansyah/quran-ios)). A change here usually belongs there too, see `AGENTS.md`.
+
 ```bash
 nvm use            # Node 24 (.nvmrc)
 npm install
